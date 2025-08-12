@@ -99,6 +99,7 @@ html {
   scroll-behavior: smooth;
 }
 
+
 body {
   margin: 0 0 var(--header-height) 0;
   font-family: var(--body-font);
